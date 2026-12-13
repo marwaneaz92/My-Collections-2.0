@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">My Collections</string>
+    <string name="title_activity_main">My Collections</string>
+    <string name="package_name">com.marwane.mycollections</string>
+    <string name="custom_url_scheme">com.marwane.mycollections</string>
+</resources>
